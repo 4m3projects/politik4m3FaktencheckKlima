@@ -101,7 +101,9 @@ jobs:
       - name: Browsertest (Startseite, Übersichtsdaten, Videoseite, Fokus, Link teilen, Handy)
         env:
           NODE_PATH: ${{ runner.temp }}/pw/node_modules
-        run: node site/portal-browser-test.js
+        run: |
+          node site/portal-browser-test.js
+          node site/player-readiness-browser-test.js
       - uses: actions/upload-artifact@v4
         if: github.event_name == 'pull_request'
         with:
