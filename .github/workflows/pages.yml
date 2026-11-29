@@ -31,7 +31,8 @@ jobs:
           # Seit 20.11.2026 auch Themen-Wissensdatenbank und Verlauf: Sie fehlten hier beim Aufbau der Seite unbemerkt.
           for f in site/faktenindex.js site/faktenindex-ui.js site/faktenindex-test.js scripts/faktenindex.js docs/FAKTENINDEX.md \
                    site/wissen.js site/wissen-test.js site/themen.js scripts/wissen.js site/verlauf-test.js scripts/verlauf.js docs/VERLAUF.md \
-                   site/rangliste.js site/rangliste-test.js docs/RANGLISTE.md; do
+                   site/rangliste.js site/rangliste-test.js docs/RANGLISTE.md \
+                   site/build-site-test.js site/portal-browser-test.js; do
             if ! curl -fsSL --retry 3 "$base/$f" -o "$RUNNER_TEMP/ref"; then echo "::warning file=$f::$f im Hauptprojekt nicht abrufbar, Vergleich übersprungen"; continue; fi
             if ! cmp -s "$RUNNER_TEMP/ref" "$f"; then echo "::$level file=$f::$f weicht vom Hauptprojekt ab; Änderungen dort vornehmen und unverändert übernehmen."; bad=1; fi
           done
@@ -71,29 +72,12 @@ jobs:
           fi
       - name: Index mit Commit erzeugen
         run: node scripts/build-index.js
+      - name: Seitenaufbau testen
+        run: node --test site/build-site-test.js
       - name: Website bauen
-        run: |
-          mkdir -p _site
-          cp site/*.html site/*.css site/favicon.svg site/favicon.ico site/apple-touch-icon.png _site/
-          # Seitenskripte ohne Testdateien (*-test.js)
-          for f in site/*.js; do case "$f" in *-test.js) ;; *) cp "$f" _site/ ;; esac; done
-          mkdir -p _site/daten
-          cp daten/*.json _site/daten/
-          # Themenseiten (site/themen.js) und Verlaufsseite lesen diese beiden Dateien; sie werden nie von Hand gepflegt.
-          node scripts/wissen.js export _site/daten/wissen.json
-          node scripts/verlauf.js export _site/daten/verlauf.json
-          if [ -d faktenchecks ]; then
-            for d in faktenchecks/*; do
-              [ -d "$d" ] || continue
-              id=$(basename "$d")
-              mkdir -p "_site/daten/$id"
-              find "$d" -type f \( -name '*.json' -o -name '*.md' \) | while read -r f; do
-                rel="${f#"$d"/}"
-                mkdir -p "_site/daten/$id/$(dirname "$rel")"
-                cp "$f" "_site/daten/$id/$rel"
-              done
-            done
-          fi
+        # scripts/build-site.js (docs/WEBSEITE.md, „Seitenaufbau“): Seitendateien mit ?v=<Commit>, Daten, Übersichtsdaten
+        # (daten/uebersicht.json), Themen, Verlauf und Einstiegsseiten video/<ID>/ für geteilte Links.
+        run: node scripts/build-site.js _site
       - name: Alle Datendateien der Webseite vorhanden
         # Die Webseite blendet fehlende Daten still aus (keine Themen, „Noch kein Verlauf“). Deshalb hier hart prüfen,
         # dass jede Datei existiert und nicht leer ist, die app.js und themen.js laden.
@@ -109,6 +93,15 @@ jobs:
             const bad = fc.filter(id => !wv.has(id) || !vv.has(id));
             if (bad.length) { console.log("::error::Ohne Themen oder Verlauf: " + bad.join(", ")); process.exit(1); }
             console.log(`OK: ${fc.length} Videos mit Themen und Verlauf.`);'
+      - name: Playwright für die Browsertests bereitstellen (nur im Runner, nichts im Repository)
+        run: |
+          set -euo pipefail
+          npm install --no-save --no-audit --no-fund --prefix "$RUNNER_TEMP/pw" playwright@1.63.0
+          "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Browsertest (Startseite, Übersichtsdaten, Videoseite, Fokus, Link teilen, Handy)
+        env:
+          NODE_PATH: ${{ runner.temp }}/pw/node_modules
+        run: node site/portal-browser-test.js
       - uses: actions/upload-artifact@v4
         if: github.event_name == 'pull_request'
         with:
