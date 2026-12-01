@@ -246,13 +246,15 @@ Die Regierungsantwort aus Rheinland-Pfalz und der eigene Einsatzbericht der Feue
 
 **Fundstelle:** 05:49–05:57 · **Art:** Tatsachenbehauptung · **Status:** In Bearbeitung
 
-Die frühe Regierungsantwort bestätigt den Brand, nennt eine Schadenssumme jedoch nur im wiedergegebenen Fragetext unter Berufung auf Medien. Das ist keine eigene abgeschlossene Schadensfeststellung der Landesregierung. Ein unabhängiger bezifferter Ermittlungs-, Betreiber- oder Versicherungsnachweis liegt nicht vor; die Summe bleibt offen.
+Polizei und Landesregierung bestätigen Brand und betroffene Anlage. Die rund 1,5 Millionen Euro im Fragetext der Landtagsdrucksache sind keine eigene Schadensfeststellung der Landesregierung. Im Rheinpfalz-Interview vom 11.05.2026 hält Rüdiger Milke, kaufmännischer Leiter und Prokurist der Stadtwerke Bad Vilbel, die frühe Schätzung von rund 1,5 Millionen Euro nicht für zu niedrig, nennt aber bewusst keine endgültige Summe. Die Windparkgesellschaft bestätigt, dass die Stadtwerke Bad Vilbel Miteigentümer sind. Das stützt die Millionengrößenordnung als vorläufige Einordnung. Endsumme und Originalton des Einspielers sind nicht verifiziert; die Bewertung bleibt offen.
 
-**Zurechnung:** Übernommen. Der Nachrichteneinspieler wird als reales Brandbeispiel übernommen; seine Schadensangabe ist ein gesonderter, noch nicht bestätigter Sachgehalt.
+**Zurechnung:** Übernommen laut Untertitelkontext. Wortlaut und Sprecherrolle des Einspielers sind noch nicht am Originalton kontrolliert.
 
 **Sachquellen:**
 
 - [Landtag Rheinland-Pfalz: Antwort 18/14419, Kirrweiler](https://dokumente.landtag.rlp.de/landtag/drucksachen/14419-18.pdf): 01./02.04.2026, Regierungsantwort PDF-S.2–4: WEA 3 Kirrweiler. Brandursache und mögliches Verschulden damals noch in Ermittlung, Bodengutachten offen. Millionensumme steht nur im Fragetext unter Berufung auf Medien.
+- [DIE RHEINPFALZ: Interview vom 11.05.2026](https://www.rheinpfalz.de/lokal/kreis-kusel_artikel%2C-brand-im-windpark-kirrweiler-das-ist-der-stand-bei-ursachenforschung-und-reparaturpl%C3%A4nen-_arid%2C5888995.html): Die Größenordnung wird vorläufig aus dem Kreis der Miteigentümer gestützt; keine festgestellte Endsumme. Relevanter Interviewabschnitt im öffentlichen Suchindex gelesen.
+- [Windparkgesellschaft: Eigentümer](https://www.windpark-kirrweiler.de/index.php?id1=11): Stadtwerke Bad Vilbel und Viernheim; keine Schadensangabe.
 
 ## 0015 · Die Redaktion fand für die letzten zwölf Monate sieben deutsche Windradbrände in Presse-, Social-Media- und Feuerwehrmeldungen.
 

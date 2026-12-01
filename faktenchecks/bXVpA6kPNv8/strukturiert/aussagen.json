@@ -654,6 +654,22 @@
       "details": "Antwort vom 19.08.2024, S. 4, Frage 5. Keine bekannten Fälle für Baden-Württemberg zum damaligen Stand, keine bundesweite Aussage.",
       "accessedOn": "2026-12-01",
       "accessBasis": "Relevante Fundstelle im amtlichen Original-PDF geprüft."
+    },
+    {
+      "id": "KIRRINTERVIEW",
+      "title": "DIE RHEINPFALZ: Interview zum Brand in Kirrweiler",
+      "url": "https://www.rheinpfalz.de/lokal/kreis-kusel_artikel%2C-brand-im-windpark-kirrweiler-das-ist-der-stand-bei-ursachenforschung-und-reparaturpl%C3%A4nen-_arid%2C5888995.html",
+      "details": "11.05.2026: Ein Vertreter eines Miteigentümers ordnet die frühe Schätzung von rund 1,5 Mio. Euro ein und legt sich nicht auf eine Endsumme fest.",
+      "accessedOn": "2026-12-01",
+      "accessBasis": "Relevanter veröffentlichter Interviewabschnitt im öffentlichen Suchindex gelesen; Verlagsseite nicht direkt abrufbar. Primäraussage des Befragten, übermittelt durch die Redaktion; kein Gutachten."
+    },
+    {
+      "id": "KIRREIGENTUM",
+      "title": "Windpark Kirrweiler: Über uns",
+      "url": "https://www.windpark-kirrweiler.de/index.php?id1=11",
+      "details": "Selbstauskunft der Windparkgesellschaft zu ihren Eigentümern: Stadtwerke Bad Vilbel und Stadtwerke Viernheim.",
+      "accessedOn": "2026-12-01",
+      "accessBasis": "Eigentumsverhältnisse auf der Seite der Gesellschaft direkt geprüft; keine Schadensbewertung."
     }
   ],
   "claims": [
@@ -5382,7 +5398,7 @@
       "kind": "Tatsachenbehauptung",
       "status": "In Bearbeitung",
       "description": "Der Windradbrand bei Kirrweiler habe einen Millionenschaden verursacht.",
-      "reason": "Die Polizei bestätigt das kontrollierte Ausbrennen der Anlage, beziffert den Schaden aber nicht. Die Landesregierung identifiziert die Anlage als WEA 3. Die in derselben Drucksache genannte Schätzung von etwa 1,5 Millionen Euro steht im Fragetext des Abgeordneten als Medienangabe, nicht in der amtlichen Antwort. Öffentlich auffindbare Meldungen zur weiteren Begutachtung ersetzen keine bezifferte amtliche, Betreiber- oder Versicherungsfeststellung. Die Schadenssumme bleibt offen; der Brand selbst ist separat belegt.",
+      "reason": "Polizei und Landesregierung bestätigen Brand und betroffene Anlage. Die rund 1,5 Millionen Euro im Fragetext der Landtagsdrucksache sind keine eigene Schadensfeststellung der Landesregierung. Im Rheinpfalz-Interview vom 11.05.2026 hält Rüdiger Milke, kaufmännischer Leiter und Prokurist der Stadtwerke Bad Vilbel, die frühe Schätzung von rund 1,5 Millionen Euro nicht für zu niedrig, nennt aber bewusst keine endgültige Summe. Die Windparkgesellschaft bestätigt, dass die Stadtwerke Bad Vilbel Miteigentümer sind. Das stützt die Millionengrößenordnung als vorläufige Einordnung. Endsumme und Originalton des Einspielers sind nicht verifiziert; die Bewertung bleibt offen.",
       "assessmentBasis": "Vollständige deutsche Originalcaptions mit Nutzertranskript und Redaktionsskript abgeglichen; Sachprüfung anhand der zugeordneten Originalquellen und ihrer Reichweite. Eigene Paraphrase, ungefähre Zeitposition; keine audiovisuelle Vollkontrolle.",
       "occurrences": [
         {
@@ -5412,6 +5428,14 @@
         {
           "sourceId": "F20",
           "note": "Bestätigt Brand, Einsatz und kontrolliertes Ausbrennen im Februar 2026; keine Schadenssumme."
+        },
+        {
+          "sourceId": "KIRRINTERVIEW",
+          "note": "Vorläufige Einordnung der Größenordnung durch den Vertreter eines Miteigentümers; keine Endsumme."
+        },
+        {
+          "sourceId": "KIRREIGENTUM",
+          "note": "Bestätigt die Eigentümerrolle der Stadtwerke Bad Vilbel; beziffert keinen Schaden."
         }
       ],
       "research": {
