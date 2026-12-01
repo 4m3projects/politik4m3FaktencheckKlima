@@ -871,6 +871,22 @@
       "details": "Für Grünwald 2026: 19.216,27 Euro je Einwohner, Platz 1 im Landkreis, Platz 4 im Landesvergleich der Tabelle. Keine bundesweite Vermögensrangliste.",
       "accessedOn": "2026-11-28",
       "accessBasis": "Relevante Angabe in der verlinkten Quelle nachgeprüft."
+    },
+    {
+      "id": "TUCAMPUS25",
+      "title": "TU Darmstadt: SKEWS-Forschungsbetrieb am Campusnetz",
+      "url": "https://www.geo.tu-darmstadt.de/iag/aktuelles_iag/neues_geo_details_110144.de.jsp",
+      "details": "Anschluss und Aufnahme des Forschungsbetriebs im Oktober 2025. Keine dokumentierte Auswertung eines abgeschlossenen saisonalen Entladezyklus.",
+      "accessedOn": "2026-12-01",
+      "accessBasis": "Einschlägige Originalfundstelle gelesen."
+    },
+    {
+      "id": "PUSHITD33",
+      "title": "PUSH-IT: Deliverable D3.3, 20.07.2026, Abschnitt 3.1 (PDF-S. 16)",
+      "url": "https://www.push-it-thermalstorage.eu/wp-content/uploads/2026/09/PUSH-IT-D3.3-Evaluation-of-Co-Simulation-results-lessons-learned-for-application-and-optimization_Final.pdf#page=16",
+      "details": "Praktisch erfolgreiches Laden im Campusnetz; bis zum Berichtsstand keine erfolgreiche Wärmeentnahme. Varianten in Abschnitt 3.2 sind Simulationen.",
+      "accessedOn": "2026-12-01",
+      "accessBasis": "Einschlägige Originalfundstelle gelesen."
     }
   ],
   "claims": [
@@ -6792,8 +6808,8 @@
       "kind": "Tatsachenbehauptung",
       "status": "Offen",
       "description": "Der Speicher wird im Test monatelang mit 50 °C geladen und im Winter ebenso lange entladen.",
-      "reason": "Die Forschenden dokumentieren in der Versuchsreihe 2024/2025 bis zu 50 °C in der Ladeflüssigkeit und etwa 20 °C bei der Entnahme. Die fünf Zyklen waren verkürzt; der letzte wechselte täglich. Das belegt kein monatelanges kontinuierliches Laden bei 50 °C. Ob die Passage einen späteren Betrieb oder das saisonale Prinzip beschreibt, bleibt unklar.",
-      "assessmentBasis": "Sinngemäße Erfassung der gesprochenen Passage, keine wörtliche Wiedergabe. Themenstand zur Veröffentlichung; Quellenabgleich wie angegeben. Quellen nachgeprüft am 28.11.2026.",
+      "reason": "Im früheren SKEWS-Feldversuch 2024/2025 erreichte die Ladeflüssigkeit bis zu 50 °C; bei der Entnahme waren es etwa 20 °C. Die fünf Versuchszyklen waren verkürzt, der letzte wechselte täglich. Davon zu trennen ist der im Oktober 2025 begonnene netzgekoppelte Forschungsbetrieb: PUSH-IT dokumentiert am 20.07.2026 eine praktisch gelungene Wärmeeinspeicherung, aber noch keine erfolgreiche Wärmeentnahme im Campusnetz. Der Bericht führt Anschlussstelle, warme Witterung und einen niedrigeren Bedarf als Gründe an. Optimierte Anschlussvarianten sind Simulationen, keine gemessenen Entladeergebnisse. Der Bericht belegt weder einen späteren Stand noch, ob die Doku einen real absolvierten Zyklus oder das saisonale Prinzip meint.",
+      "assessmentBasis": "Sinngemäße Erfassung der gesprochenen Passage, keine wörtliche Wiedergabe. Themenstand zur Veröffentlichung; Quellenabgleich wie angegeben. Quellen nachgeprüft am 28.11.2026. Ergänzender Primärquellenabgleich am 01.12.2026 (Andy); kein erneuter Originaltonabgleich.",
       "occurrences": [
         {
           "startSeconds": 2259,
@@ -6820,6 +6836,14 @@
         {
           "sourceId": "SKEWSEXP",
           "note": "Fünf verkürzte Lade-/Entladezyklen 2024/2025; bis zu 50 °C in der Ladeflüssigkeit."
+        },
+        {
+          "sourceId": "TUCAMPUS25",
+          "note": "Anschluss und Aufnahme des Forschungsbetriebs im Oktober 2025. Keine dokumentierte Auswertung eines abgeschlossenen saisonalen Entladezyklus."
+        },
+        {
+          "sourceId": "PUSHITD33",
+          "note": "Praktisch erfolgreiches Laden im Campusnetz; bis zum Berichtsstand keine erfolgreiche Wärmeentnahme. Varianten in Abschnitt 3.2 sind Simulationen."
         }
       ]
     },
