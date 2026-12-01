@@ -887,6 +887,14 @@
       "details": "Praktisch erfolgreiches Laden im Campusnetz; bis zum Berichtsstand keine erfolgreiche Wärmeentnahme. Varianten in Abschnitt 3.2 sind Simulationen.",
       "accessedOn": "2026-12-01",
       "accessBasis": "Einschlägige Originalfundstelle gelesen."
+    },
+    {
+      "id": "BAFABEW2",
+      "title": "BAFA: Bundesförderung für effiziente Wärmenetze, Modul 2, S. 5",
+      "url": "https://www.bafa.de/SharedDocs/Downloads/DE/Energie/bew_merkblatt_antragstellung_m2.pdf?__blob=publicationFile&v=2#page=5",
+      "details": "40 % der förderfähigen Ausgaben, nicht automatisch aller Projektkosten. Auszahlung nach Prüfung der nachgewiesenen Ausgaben. Programmbedingung, kein Bewilligungs- oder Zahlungsbeleg für Laufzorn II.",
+      "accessedOn": "2026-12-01",
+      "accessBasis": "Einschlägige Originalfundstelle im BAFA-Merkblatt gelesen."
     }
   ],
   "claims": [
@@ -4846,8 +4854,8 @@
       "kind": "Tatsachenbehauptung",
       "status": "Offen",
       "description": "Der Bund finanziert 40 Prozent der Kosten von Laufzorn II.",
-      "reason": "Die Doku nennt 40 % Finanzierung durch den Bund. In der früheren Stufe sind 61 Mio. Euro bei rund 153 Mio. Euro Gesamtansatz laut Betreiber bewilligt. Für die erweiterte Stufe wurden im Oktober 2025 rund 75 Mio. Euro Bundesförderung bei 190 Mio. Euro geschätzt (39,5 %); der neue Bescheid wurde damals noch erwartet. Das Parlament berichtete im Dezember denselben Betrag, jedoch ohne Bescheid oder Auszahlungsbeleg. Die geplante Quote ist nachvollziehbar; die endgültige Bewilligung für den erweiterten Umfang und tatsächlich geflossene Mittel bleiben offen.",
-      "assessmentBasis": "Sinngemäße Erfassung der gesprochenen Passage, keine wörtliche Wiedergabe. Themenstand zur Veröffentlichung; Quellenabgleich wie angegeben. Quellen nachgeprüft am 28.11.2026. ZDF-Passage am 28.11.2026 per lokaler Spracherkennung abgeglichen; ergänzende Quellen nachgeprüft.",
+      "reason": "Die Doku nennt 40 % Finanzierung durch den Bund. In der früheren Stufe sind 61 Mio. Euro bei rund 153 Mio. Euro Gesamtansatz laut Betreiber bewilligt. Für die erweiterte Stufe wurden im Oktober 2025 rund 75 Mio. Euro Bundesförderung bei 190 Mio. Euro geschätzt (39,5 %); der neue Bescheid wurde damals noch erwartet. Das Parlament berichtete im Dezember denselben Betrag, jedoch ohne Bescheid oder Auszahlungsbeleg. Die geplante Quote ist nachvollziehbar; die endgültige Bewilligung für den erweiterten Umfang und tatsächlich geflossene Mittel bleiben offen. Das BAFA-Merkblatt für BEW-Modul 2 nennt 40 % der förderfähigen Ausgaben, nicht pauschal 40 % aller Projektkosten. Der allgemeine Fördersatz bestätigt weder den späteren Zuwendungsbescheid noch eine Auszahlung für Laufzorn II.",
+      "assessmentBasis": "Sinngemäße Erfassung der gesprochenen Passage, keine wörtliche Wiedergabe. Themenstand zur Veröffentlichung; Quellenabgleich wie angegeben. Quellen nachgeprüft am 28.11.2026. ZDF-Passage am 28.11.2026 per lokaler Spracherkennung abgeglichen; ergänzende Quellen nachgeprüft. Ergänzender BAFA-Quellenabgleich am 01.12.2026 (Andy); kein neuer Originaltonabgleich.",
       "occurrences": [
         {
           "startSeconds": 1435,
@@ -4886,6 +4894,10 @@
         {
           "sourceId": "PARL25LZ",
           "note": "Berichtet rund 190 Mio. Euro Baukosten und 75 Mio. Euro Bundesanteil. Redaktioneller Artikel, kein Förderbescheid."
+        },
+        {
+          "sourceId": "BAFABEW2",
+          "note": "40 % der förderfähigen Ausgaben, nicht automatisch aller Projektkosten. Auszahlung nach Prüfung der nachgewiesenen Ausgaben. Programmbedingung, kein Bewilligungs- oder Zahlungsbeleg für Laufzorn II."
         }
       ]
     },
