@@ -587,3 +587,19 @@ Artikel ursprünglich vom 25.09.2026. Im Korrekturhinweis ordnet der rbb die 7.5
 Bundesanstalt für Geowissenschaften und Rohstoffe, Bescheid zur Anfrage vom 21.12.2020, Versand am 22.01.2021 laut FragDenStaat-Vorgang #207029.
 
 **Zugriff 2026-11-27:** Originalbescheid geöffnet und Entscheidung samt Begründung gelesen. Die Behörde erläutert den Zugang zu den Rohdaten und lehnt die Herausgabe der angefragten Berechnung ab.
+
+## WALD25 · UBA/BLE: Waldbrandursachen 2025, Tabelle 2B
+
+[Quelle öffnen](https://www.umweltbundesamt.de/system/files/medien/384/bilder/dateien/6_Abb_Waldbrandursachen_2026-08-26.pdf)
+
+Bundesweiter Jahresüberblick; 1.175 Waldbrände, 46,3 % unbekannte Ursachen, 5,0 % sonstige Einwirkungen. Keine separate Kategorie für Windenergieanlagen.
+
+**Zugriff 2026-12-01:** Amtliche Originalfundstelle geprüft (Andy).
+
+## WALDBW24 · Landtag Baden-Württemberg: Stellungnahme 17/7212
+
+[Quelle öffnen](https://www.landtag-bw.de/resource/blob/267356/bfe570cb34b45f38a84829d8a74f7239/17-7212-d-pdf-data.pdf#page=4)
+
+Antwort vom 19.08.2024, S. 4, Frage 5. Keine bekannten Fälle für Baden-Württemberg zum damaligen Stand, keine bundesweite Aussage.
+
+**Zugriff 2026-12-01:** Amtliche Originalfundstelle geprüft (Andy).

@@ -638,6 +638,22 @@
       "details": "Bundesanstalt für Geowissenschaften und Rohstoffe, Bescheid zur Anfrage vom 21.12.2020, Versand am 22.01.2021 laut FragDenStaat-Vorgang #207029.",
       "accessedOn": "2026-11-27",
       "accessBasis": "Originalbescheid geöffnet und Entscheidung samt Begründung gelesen. Die Behörde erläutert den Zugang zu den Rohdaten und lehnt die Herausgabe der angefragten Berechnung ab."
+    },
+    {
+      "id": "WALD25",
+      "title": "UBA/BLE: Waldbrandursachen 2025, Tabelle 2B",
+      "url": "https://www.umweltbundesamt.de/system/files/medien/384/bilder/dateien/6_Abb_Waldbrandursachen_2026-08-26.pdf",
+      "details": "Bundesweiter Jahresüberblick; 1.175 Waldbrände, 46,3 % unbekannte Ursachen, 5,0 % sonstige Einwirkungen. Keine separate Kategorie für Windenergieanlagen.",
+      "accessedOn": "2026-12-01",
+      "accessBasis": "Relevante Fundstelle im amtlichen Original-PDF geprüft."
+    },
+    {
+      "id": "WALDBW24",
+      "title": "Landtag Baden-Württemberg: Stellungnahme 17/7212",
+      "url": "https://www.landtag-bw.de/resource/blob/267356/bfe570cb34b45f38a84829d8a74f7239/17-7212-d-pdf-data.pdf#page=4",
+      "details": "Antwort vom 19.08.2024, S. 4, Frage 5. Keine bekannten Fälle für Baden-Württemberg zum damaligen Stand, keine bundesweite Aussage.",
+      "accessedOn": "2026-12-01",
+      "accessBasis": "Relevante Fundstelle im amtlichen Original-PDF geprüft."
     }
   ],
   "claims": [
@@ -2631,7 +2647,7 @@
       "kind": "Tatsachenbehauptung",
       "status": "In Bearbeitung",
       "description": "In Deutschland sei bisher kein von einer Windenergieanlage ausgelöster Waldbrand bekannt.",
-      "reason": "Die Recherche identifizierte keinen belastbaren Gegenfall, aber auch keine vollständige aktuelle nationale Ereignisübersicht. Eine historische hessische Auskunft und die Aussage des Projektierers Vortex, ihm sei kein Fall bekannt, belegen keinen deutschlandweiten Kenntnisstand 2026. Die Vortex-Antwort steht in einem Bürgerforum und stammt nicht von der Landesregierung. Die Aussage bleibt offen; fehlende Bestätigung ist kein Beweis für einen geschehenen Waldbrand und erst recht kein Nachweis häufigen Auftretens.",
+      "reason": "Die Recherche identifizierte keinen belastbaren Gegenfall, aber auch keine vollständige aktuelle nationale Ereignisübersicht. Eine historische hessische Auskunft und die Aussage des Projektierers Vortex, ihm sei kein Fall bekannt, belegen keinen deutschlandweiten Kenntnisstand 2026. Die Vortex-Antwort steht in einem Bürgerforum und stammt nicht von der Landesregierung. Die Aussage bleibt offen; fehlende Bestätigung ist kein Beweis für einen geschehenen Waldbrand und erst recht kein Nachweis häufigen Auftretens. Die bundesweite Waldbrandstatistik erfasst 2025 insgesamt 1.175 Fälle. Bei 46,3 % ist die Ursache unbekannt; 5,0 % fallen unter sonstige Einwirkungen. Die veröffentlichte Ursachenübersicht weist Windenergieanlagen nicht gesondert aus und deckt 2026 nicht ab. Das baden-württembergische Umweltministerium meldete im August 2024 keine bekannten Fälle für sein Bundesland. Beide Quellen belegen weder einen Einzelfall noch eine bundesweite Null bis zum Erscheinungsdatum des Videos.",
       "assessmentBasis": "Vollständige deutsche Originalcaptions mit Nutzertranskript und Redaktionsskript abgeglichen; Sachprüfung anhand der zugeordneten Originalquellen und ihrer Reichweite. Eigene Paraphrase, ungefähre Zeitposition; keine audiovisuelle Vollkontrolle.",
       "occurrences": [
         {
@@ -2665,6 +2681,14 @@
         {
           "sourceId": "F11",
           "note": "Abschnitt IV. Vortex, Frage 4.10: dem antwortenden Unternehmen kein entsprechender Waldbrand bekannt. Selbstauskunft eines Projektierers auf einer Dialogseite, keine amtliche Vollerhebung."
+        },
+        {
+          "sourceId": "WALD25",
+          "note": "Bundesweiter Jahresüberblick; 1.175 Waldbrände, 46,3 % unbekannte Ursachen, 5,0 % sonstige Einwirkungen. Keine separate Kategorie für Windenergieanlagen."
+        },
+        {
+          "sourceId": "WALDBW24",
+          "note": "Antwort vom 19.08.2024, S. 4, Frage 5. Keine bekannten Fälle für Baden-Württemberg zum damaligen Stand, keine bundesweite Aussage."
         }
       ],
       "research": {
@@ -2691,6 +2715,16 @@
               "F11"
             ],
             "result": "Die Recherche identifizierte keinen belastbaren Gegenfall, aber auch keine vollständige aktuelle nationale Ereignisübersicht. Eine historische hessische Auskunft und die Aussage des Projektierers Vortex, ihm sei kein Fall bekannt, belegen keinen deutschlandweiten Kenntnisstand 2026. Die Vortex-Antwort steht in einem Bürgerforum und stammt nicht von der Landesregierung. Die Aussage bleibt offen; fehlende Bestätigung ist kein Beweis für einen geschehenen Waldbrand und erst recht kein Nachweis häufigen Auftretens."
+          },
+          {
+            "date": "2026-12-01",
+            "agent": "Andy",
+            "strategy": "Amtliche nationale Ursachenstatistik und regionale Landtagsantwort auf Reichweite prüfen.",
+            "sourceIds": [
+              "WALD25",
+              "WALDBW24"
+            ],
+            "result": "Die bundesweite Waldbrandstatistik erfasst 2025 insgesamt 1.175 Fälle. Bei 46,3 % ist die Ursache unbekannt; 5,0 % fallen unter sonstige Einwirkungen. Die veröffentlichte Ursachenübersicht weist Windenergieanlagen nicht gesondert aus und deckt 2026 nicht ab. Das baden-württembergische Umweltministerium meldete im August 2024 keine bekannten Fälle für sein Bundesland. Beide Quellen belegen weder einen Einzelfall noch eine bundesweite Null bis zum Erscheinungsdatum des Videos."
           }
         ]
       },
