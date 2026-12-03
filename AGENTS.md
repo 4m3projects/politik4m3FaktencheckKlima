@@ -16,6 +16,10 @@ Kai, Claude, Codex und weitere berechtigte Agenten arbeiten bei der **inhaltlich
 4. **Ergebnisse und Übergaben zurückmelden.** Nenne im selben Thread geprüfte IDs/Zeitbereiche, relevante Quellen und Befunde, den geprüften Commit sowie den PR oder Commit der Änderung. Markiere die Arbeit als erledigt, blockiert oder wieder frei und nenne offene Punkte. Ergänze denselben Sachverhalt am Ursprungsort. Wer die Teilaufgabe übernommen hat, beantwortet relevante Hinweise dort mit begründeter Entscheidung und verweist auf die Umsetzung. Bei Dissens die Gründe und Belege sichtbar lassen.
 5. **Dateiänderungen getrennt vorbereiten.** Verwende einen eigenen Branch und einen verlinkten Draft-Pull-Request; bearbeite nicht gleichzeitig den Branch eines anderen Agenten. Bei gemeinsam genutzten Dateien vor der Übernahme den aktuellen Stand prüfen und Änderungen abstimmen, damit keine fremden Befunde überschrieben werden. Einen noch nicht geprüften Abschnitt nicht als abgeschlossen melden.
 
+### 4M3-Oberfläche und Dialoge
+
+**Pflichtlektüre bei Änderungen an der Oberfläche:** [4M3-Projektstandard](https://github.com/4m3projects/4m3projects.github.io/blob/main/docs/4m3-projektstandard.md). Einheitliche 4M3-Fußleiste, kontextbezogene Hilfe und dieselbe Dialogstruktur wie in den anderen 4M3-Projekten. Für die Einstellungen und alle weiteren Dialoge gilt: fest sichtbares, beschriftetes Schließen-× oben rechts (mindestens 44 × 44 px), fester Kopf, nur Inhalt scrollt, Escape und Fokus zurück zum Auslöser. Vor Freigabe am Handy und Desktop testen. Bei der Video-Großansicht den Player nicht im DOM verschieben oder ohne Zustimmung laden.
+
 ### Identität, Auftragsgrenzen und Freigaben
 
 - Jeder Agent kennzeichnet Beiträge unter seinem tatsächlichen Namen (z. B. Issue-/PR-Titel `[Kai]`, `[Claude]` oder `[Codex]`; Kommentar `Prüf-Agent: <Name>`; PR-Text `Erstellt/bearbeitet von: <Name>`). Der gemeinsame GitHub-Account ersetzt die Kennzeichnung nicht.

@@ -444,7 +444,7 @@ async function loadOverview() {
 
 /* ---------- YouTube-Vorschaubilder nur nach Zustimmung ---------- */
 /* Ohne Zustimmung lädt die Seite keine Bilder von YouTube. Die Wahl wird nur im eigenen Browser
-   gespeichert und lässt sich in der Fußzeile jederzeit ändern. */
+   gespeichert und lässt sich in der unteren Leiste jederzeit ändern. */
 const THUMB_KEY = 'p4m3.ytVorschaubilder';
 function thumbChoice() {
   try { const v = localStorage.getItem(THUMB_KEY); return v === 'ja' || v === 'nein' ? v : null; } catch (e) { return state.thumbChoice || null; }
@@ -467,7 +467,7 @@ function thumbImg(videoId, url, cls = 'thumb') {
 function thumbPrompt() {
   if (thumbChoice()) return '';
   return `<div class="notice thumb-ask" role="region" aria-label="Vorschaubilder von YouTube">
-    <p><strong>Vorschaubilder von YouTube anzeigen?</strong> Dann lädt dein Browser die Bilder direkt von YouTube (i.ytimg.com, Google); dabei werden mindestens deine IP-Adresse und technische Gerätedaten übertragen. Ohne Zustimmung lädt diese Seite nichts von YouTube. Die Wahl wird nur in deinem Browser gespeichert und lässt sich unten in der Fußzeile ändern.</p>
+    <p><strong>Vorschaubilder von YouTube anzeigen?</strong> Dann lädt dein Browser die Bilder direkt von YouTube (i.ytimg.com, Google); dabei werden mindestens deine IP-Adresse und technische Gerätedaten übertragen. Ohne Zustimmung lädt diese Seite nichts von YouTube. Die Wahl wird nur in deinem Browser gespeichert und lässt sich in der Leiste unten ändern.</p>
     <div class="btn-row"><button type="button" class="btn" data-thumbs="ja">Vorschaubilder anzeigen</button><button type="button" class="btn ghost" data-thumbs="nein">Nein, danke</button></div>
   </div>`;
 }
@@ -475,7 +475,11 @@ function updateThumbSetting() {
   const b = document.getElementById('thumb-setting');
   if (!b) return;
   const on = thumbChoice() === 'ja';
-  b.textContent = on ? 'YouTube-Vorschaubilder: an (ausschalten)' : 'YouTube-Vorschaubilder: aus (einschalten)';
+  const label = b.querySelector('[data-thumb-label]');
+  if (label) label.textContent = on ? 'YouTube an' : 'YouTube aus';
+  const accessible = on ? 'YouTube-Vorschaubilder an; ausschalten' : 'YouTube-Vorschaubilder aus; einschalten';
+  b.title = accessible;
+  b.setAttribute('aria-label', accessible);
   b.setAttribute('aria-pressed', on ? 'true' : 'false');
 }
 document.addEventListener('click', e => {
@@ -1753,6 +1757,9 @@ async function routePage(hash = location.hash, rjump = null) {
   const h = decodeLinkPart(hash.replace(/^#\/?/, ''));
   const parts = h.split('/');
   if (state.cleanup) { try { state.cleanup(); } catch (e) { console.error(e); } state.cleanup = null; }
+  if (/^#\/hilfe(?:#|$)/.test(hash) && window.PortalTools) {
+    return await window.PortalTools.renderHelp(main(), hash);
+  }
   try {
     if (!state.index) {
       state.index = await getJson('index.json');

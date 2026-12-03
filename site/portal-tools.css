@@ -1,0 +1,73 @@
+/* 4M3-Werkzeugleiste: eine feste Zeile, Platz am Dokumentende sowie scrollbare Dialoge. */
+:root { --portal-tools-height: 55px; scroll-padding-bottom: calc(var(--portal-tools-height) + env(safe-area-inset-bottom) + 10px); }
+body { padding-bottom: calc(var(--portal-tools-height) + env(safe-area-inset-bottom)); }
+.portal-tools {
+  position: fixed; inset: auto 0 0; z-index: 20;
+  padding-bottom: env(safe-area-inset-bottom);
+  border-top: 1px solid var(--line); background: var(--surface);
+  box-shadow: 0 -2px 8px rgba(0,0,0,.06);
+}
+.portal-tools-inner { display: grid; grid-template-columns: auto auto minmax(0,1fr) auto auto; align-items: center; gap: 4px; min-height: calc(var(--portal-tools-height) - 1px); }
+.portal-tool {
+  display: inline-flex; align-items: center; justify-content: center; gap: .28rem;
+  min-width: 44px; min-height: 44px; padding: 0 .45rem;
+  color: var(--text); background: var(--surface-2); border: 1px solid var(--line);
+  border-radius: 8px; white-space: nowrap; text-decoration: none; font: 650 .86rem/1.1 var(--font); cursor: pointer;
+}
+.portal-tool:is(:hover,[aria-pressed="true"]) { color: var(--accent-ink); background: var(--accent-soft); border-color: var(--accent); }
+.portal-tool:focus-visible { outline-offset: 1px; }
+.portal-tool svg { width: 20px; height: 20px; flex: none; }
+.portal-overview { color: var(--accent-ink); }
+#thumb-setting { justify-self: center; }
+.portal-help-open { margin-inline-start: auto; font-size: 1.15rem; }
+.portal-dialog {
+  width: min(94vw, 36rem); max-height: 78vh; max-height: min(78dvh, 42rem); padding: 0;
+  background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: var(--radius);
+  box-shadow: var(--shadow); overflow: hidden;
+}
+.portal-dialog[open] { display: flex; flex-direction: column; }
+.portal-dialog::backdrop { background: rgba(15,22,36,.57); }
+.portal-dialog-head { display: flex; align-items: center; flex: none; justify-content: space-between; gap: .65rem; padding: .5rem .68rem; border-bottom: 1px solid var(--line); }
+.portal-dialog-head h2 { margin: 0; }
+.portal-dialog-close { flex: none; font-size: 1.22rem; }
+.portal-dialog-body { overflow: auto; overscroll-behavior: contain; padding: .75rem; min-height: 0; }
+.portal-dialog-body p:empty { display: none; }
+.portal-dialog-body p:last-child { margin-bottom: 0; }
+.portal-theme { display: flex; flex-wrap: wrap; gap: .2rem .8rem; border: 1px solid var(--line); border-radius: var(--radius-s); margin: 0 0 .75rem; }
+.portal-theme label { display: inline-flex; gap: .35rem; align-items: center; min-height: 42px; }
+.portal-share-url { display: block; width: 100%; margin-top: .24rem; padding: .42rem .5rem; border: 1px solid var(--line); border-radius: var(--radius-s); color: var(--text); background: var(--surface-2); font: inherit; }
+.portal-share-actions { display: flex; flex-wrap: wrap; gap: .35rem; margin-block: .65rem; }
+.portal-help-toc { display: flex; flex-wrap: wrap; gap: .32rem; margin-block: .7rem 1rem; }
+.portal-help-toc :is(a,button) {
+  border: 1px solid var(--line); border-radius: var(--radius-s); padding: .35rem .5rem; color: var(--accent-ink);
+  background: var(--surface-2); font: 600 .85rem/1.25 var(--font); text-decoration: none;
+}
+.portal-help-toc button { cursor: pointer; }
+.portal-help-toc button[aria-pressed="true"] { border-color: var(--accent); }
+.portal-help-page { max-width: 49rem; padding-block: 1.25rem 2rem; }
+.portal-help-page .portal-help-topic { padding-block: .65rem; border-top: 1px solid var(--line); }
+.portal-fullscreen-exit { position: fixed; z-index: 21; top: max(.45rem, env(safe-area-inset-top)); right: .45rem; font-size: 1.25rem; }
+[hidden].portal-tool, .portal-share-actions [hidden] { display: none; }
+.portal-zen { --portal-tools-height: 0px; scroll-padding-top: 10px; }
+.portal-zen :is(.topbar,.footer,.portal-tools) { display: none; }
+.portal-zen #inhalt { padding-top: 3rem; }
+@media (max-width: 999px) { .topbar-inner > .portal-help-open { grid-area: 1 / 2; } }
+@media (max-width: 360px) {
+  .portal-tools-inner { gap: 3px; width: calc(100% - 14px); }
+  #thumb-setting { gap: .2rem; padding-inline: .33rem; }
+  #thumb-setting svg { width: 17px; height: 17px; }
+}
+/* Die bestehende Video-Großansicht folgt demselben Dialograhmen. Der Player bleibt im DOM. */
+.vc-dialog-head { display: none; }
+.vc.is-expanded { overflow: hidden; }
+.vc.is-expanded .vc-shell { min-height: 0; overflow: hidden; }
+.vc.is-expanded .vc-dialog-head { display: flex; padding-inline: 0; }
+.vc.is-expanded .vc-toolbar { flex: none; }
+.vc.is-expanded .vc-dialog-head .vc-close { min-width: 44px; min-height: 44px; }
+@media (max-width: 899px) { .vc.is-expanded .vc-grid { overflow: auto; overscroll-behavior: contain; } }
+/* Lange Beschreibungen in bestehenden Video-Karten dürfen den mobilen Viewport nicht verbreitern. */
+.card .claim-top .badge.kind { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+@media (max-width: 360px) {
+  .portal-tools-inner { padding-inline: 0; }
+  #thumb-setting { max-width: 100%; white-space: normal; font-size: .73rem; }
+}
