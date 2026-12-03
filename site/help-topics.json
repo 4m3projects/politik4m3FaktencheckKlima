@@ -1,0 +1,42 @@
+[
+  {
+    "id": "navigation",
+    "title": "Faktenchecks finden",
+    "paragraphs": [
+      "Unter „Faktenchecks“ findest du die Videos dieses Portals zu Klima und Energie. Öffne einen Eintrag, um den bisherigen Prüfstand zu sehen. Unter „Themen“ findest du Prüfungen zu einem Sachgebiet; der „Verlauf“ zeigt veröffentlichte Änderungen.",
+      "Mit dem 4M3-Button unten kommst du zur Übersicht aller Faktencheck-Projekte. Über „Teilen“ kopierst oder verschickst du den Link zur gerade geöffneten Ansicht."
+    ]
+  },
+  {
+    "id": "aussagen",
+    "title": "Aussagen und Quellen lesen",
+    "paragraphs": [
+      "Ein Faktencheck trennt einzelne nachprüfbare Aussagen. Zu einer geprüften Aussage stehen die Einordnung, die Begründung und die passenden Quellen. Folge einem Quellenlink, um selbst nachzulesen, worauf der Befund beruht.",
+      "Nicht jede Aussage ist schon geprüft. „Noch nicht geprüft“ und „In Bearbeitung“ sind Arbeitsstände, keine Urteile. „Nicht überprüfbar“ bedeutet, dass es für die Aussage keine geeignete öffentliche Prüfgrundlage gibt; das bedeutet nicht, dass die Aussage falsch ist."
+    ]
+  },
+  {
+    "id": "verteilung",
+    "title": "Verteilungsbalken benutzen",
+    "paragraphs": [
+      "Der Balken zählt die erfassten Aussagen nach ihren Bewertungen und noch offenen Prüfständen. Wähle auf der Videoseite ein farbiges Segment oder einen Eintrag der Legende aus, um die Aussagenliste entsprechend zu filtern.",
+      "Die Anteile beziehen sich auf die bisher erfassten Aussagen. Besonders bei einem Zwischenstand zeigt der Balken nicht, wie viel vom ganzen Video geprüft wurde."
+    ]
+  },
+  {
+    "id": "ampel",
+    "title": "Gesamtampel verstehen",
+    "paragraphs": [
+      "Die Gesamtampel ist kein Urteil über den ganzen Kanal oder die beteiligten Personen. Sie bezieht sich auf die Tatsachenaussagen dieses Videos, die nach unserer Methodik in die Auswertung einfließen.",
+      "Grau bedeutet „Nicht bewertbar“: Für eine belastbare Gesamteinordnung reicht die Prüfgrundlage noch nicht. Eine farbige Ampel zeigt dagegen das Ergebnis der bisherigen auswertbaren Prüfung. Auch dann können einzelne Aussagen oder Abschnitte offen sein."
+    ]
+  },
+  {
+    "id": "player",
+    "title": "Videos und YouTube",
+    "paragraphs": [
+      "Du kannst den Faktencheck und seine Quellen ohne YouTube lesen. Der eingebettete Player wird erst geladen, wenn du aktiv „Video laden“ oder „hier abspielen“ wählst. Dabei wird eine Verbindung zu YouTube hergestellt.",
+      "Der YouTube-Schalter unten gilt nur für Vorschaubilder. Er startet keine Videos und lädt nicht automatisch den Player. Über einen YouTube-Link kannst du das Video auch direkt auf YouTube öffnen."
+    ]
+  }
+]
