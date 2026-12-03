@@ -36,7 +36,7 @@
     "title": "Videos und YouTube",
     "paragraphs": [
       "Du kannst den Faktencheck und seine Quellen ohne YouTube lesen. Der eingebettete Player wird erst geladen, wenn du aktiv „Video laden“ oder „hier abspielen“ wählst. Dabei wird eine Verbindung zu YouTube hergestellt.",
-      "Der YouTube-Schalter unten gilt nur für Vorschaubilder. Er startet keine Videos und lädt nicht automatisch den Player. Über einen YouTube-Link kannst du das Video auch direkt auf YouTube öffnen."
+      "„YouTube an“ erlaubt nur Vorschaubilder; ein Video musst du separat laden. Solange ein Player offen ist oder gerade lädt, zeigt der Schalter ebenfalls „YouTube an“. Ausschalten deaktiviert die Vorschaubilder und schließt den Player. Über einen YouTube-Link kannst du das Video auch direkt auf YouTube öffnen."
     ]
   }
 ]
