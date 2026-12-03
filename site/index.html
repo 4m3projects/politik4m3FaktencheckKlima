@@ -93,8 +93,8 @@
     <button class="portal-tool" id="portal-share-open" type="button" aria-label="Ansicht teilen" title="Ansicht teilen" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.7 7.6-4.4m-7.6 7 7.6 4.4"/></svg></button>
   </div>
 </nav>
-<dialog class="portal-dialog" id="portal-settings" aria-labelledby="portal-settings-title">
-  <div class="portal-dialog-head"><h2 id="portal-settings-title">Einstellungen</h2><button class="portal-tool portal-dialog-close" type="button" aria-label="Schließen" title="Schließen" autofocus>×</button></div>
+<dialog class="portal-dialog" id="portal-settings-dialog" aria-labelledby="portal-settings-title">
+  <div class="portal-dialog-head"><h2 id="portal-settings-title">Einstellungen</h2><button class="portal-tool portal-dialog-close" type="button" data-portal-close aria-label="Schließen" title="Schließen" autofocus>×</button></div>
   <div class="portal-dialog-body"><fieldset class="portal-theme">
       <legend>Darstellung</legend>
       <label><input type="radio" name="portal-theme" value="system"> System</label>
@@ -104,9 +104,9 @@
     <p>YouTube an erlaubt Vorschaubilder, startet aber kein Video. YouTube aus schaltet die Bilder ab und beendet einen geöffneten oder gerade ladenden Player.</p></div>
 </dialog>
 <dialog class="portal-dialog" id="portal-share" aria-labelledby="portal-share-title">
-  <div class="portal-dialog-head"><h2 id="portal-share-title">Ansicht teilen</h2><button class="portal-tool portal-dialog-close" type="button" aria-label="Schließen" title="Schließen" autofocus>×</button></div>
-  <div class="portal-dialog-body"><label for="portal-share-url">Link zu dieser Ansicht</label>
-    <input id="portal-share-url" class="portal-share-url" type="url" readonly>
+  <div class="portal-dialog-head"><h2 id="portal-share-title">Ansicht teilen</h2><button class="portal-tool portal-dialog-close" type="button" data-portal-close aria-label="Schließen" title="Schließen" autofocus>×</button></div>
+  <div class="portal-dialog-body"><label for="portal-share-link">Link zu dieser Ansicht</label>
+    <input id="portal-share-link" class="portal-share-url" type="url" readonly>
     <div class="portal-share-actions">
       <button class="btn" type="button" id="portal-share-copy">Link kopieren</button>
       <button class="btn ghost" type="button" id="portal-share-native" hidden>Weitergeben …</button>
@@ -114,10 +114,11 @@
     <p id="portal-share-status" role="status"></p></div>
 </dialog>
 <dialog class="portal-dialog" id="portal-help" aria-labelledby="portal-help-title">
-  <div class="portal-dialog-head"><h2 id="portal-help-title">Hilfe</h2><button class="portal-tool portal-dialog-close" type="button" aria-label="Schließen" title="Schließen" autofocus>×</button></div>
+  <div class="portal-dialog-head"><h2 id="portal-help-title">Hilfe</h2><button class="portal-tool portal-dialog-close" type="button" data-portal-close aria-label="Schließen" title="Schließen" autofocus>×</button></div>
   <div class="portal-dialog-body"><p id="portal-help-status" role="status"></p>
+    <p><label for="portal-help-topic">Hilfethema: </label><select id="portal-help-topic" disabled></select></p>
     <div id="portal-help-content"></div>
-    <p><a id="portal-help-full" href="#/hilfe">Diese Hilfe als Seite öffnen</a></p></div>
+    <p><a id="portal-help-route" href="#/hilfe">Diese Hilfe als Seite öffnen</a></p></div>
 </dialog>
 </body>
 </html>

@@ -27,7 +27,7 @@
       setTheme(value);
     }
   });
-  $('portal-settings')?.addEventListener('change', e => {
+  $('portal-settings-dialog')?.addEventListener('change', e => {
     if (e.target.name === 'portal-theme') setTheme(e.target.value, true);
   });
   function bindDialog(launcher, id, callback) {
@@ -42,8 +42,8 @@
     dialog.addEventListener('close', () => { if (button.isConnected) button.focus({preventScroll:true}); });
   }
 
-  bindDialog('portal-settings-open','portal-settings');
-  const shareUrl = $('portal-share-url'), shareStatus = $('portal-share-status'), native = $('portal-share-native');
+  bindDialog('portal-settings-open','portal-settings-dialog');
+  const shareUrl = $('portal-share-link'), shareStatus = $('portal-share-status'), native = $('portal-share-native');
   bindDialog('portal-share-open','portal-share', () => {
     shareUrl.value = location.href;
     shareStatus.textContent = '';
@@ -133,40 +133,38 @@
     for (const p of topic.paragraphs) section.append(element('p',p));
     return section;
   }
-  function loadDialogHelp(dialog, section, moveFocus = false) {
+  function loadDialogHelp(dialog, section) {
     const revision = ++modalRevision, status = $('portal-help-status'), body = $('portal-help-content');
-    $('portal-help-full').href = helpBase + '#' + section;
+    $('portal-help-route').href = helpBase + '#' + section;
+    const picker = $('portal-help-topic');
     body.replaceChildren();
     status.textContent = 'Hilfe wird geladen …';
     getHelp().then(topics => {
       if (!dialog.open || revision !== modalRevision) return;
       status.textContent = '';
       const q = topics.find(t => t.id === section) || topics[0];
-      const topicNav = element('nav','',{'aria-label':'Weitere Hilfethemen','class':'portal-help-toc'});
-      for (const t of topics) {
-        const button = element('button',t.title,{type:'button','aria-pressed':String(t.id===q.id)});
-        button.addEventListener('click', () => {
-          loadDialogHelp(dialog,t.id,true);
-          dialog.querySelector('.portal-dialog-body').scrollTop=0;
-        });
-        topicNav.append(button);
+      if (!picker.options.length) {
+        for (const t of topics) picker.add(new Option(t.title,t.id));
       }
-      body.replaceChildren(helpArticle(q,'h3'),topicNav);
-      if (moveFocus) {
-        const heading = body.querySelector('h3');
-        heading.tabIndex = -1;
-        heading.focus({preventScroll:true});
-      }
+      picker.value = q.id;
+      picker.disabled = false;
+      body.replaceChildren(helpArticle(q,'h3'));
     }).catch(() => {
       if (dialog.open && revision === modalRevision) status.textContent = 'Die Hilfe konnte nicht geladen werden. Öffne sie erneut, um es noch einmal zu versuchen.';
     });
   }
   bindDialog('portal-help-open','portal-help', dialog => loadDialogHelp(dialog,contextualSection(location.hash)));
-  $('portal-help-full')?.addEventListener('click', () => $('portal-help').close());
+  $('portal-help-topic')?.addEventListener('change', e => {
+    const dialog = $('portal-help');
+    if (!dialog.open) return;
+    loadDialogHelp(dialog,e.target.value);
+    dialog.querySelector('.portal-dialog-body').scrollTop = 0;
+  });
+  $('portal-help-route')?.addEventListener('click', () => $('portal-help').close());
   async function renderHelp(main, hash) {
     const wrap = element('div','',{'class':'wrap portal-help-page'});
-    const title = element('h1','Hilfe zum Faktencheck Klima & Energie');
-    const intro = element('p','So findest du Prüfungen, liest Quellen und kannst den Prüfstand einschätzen.');
+    const title = element('h1','Hilfe zur Webseite');
+    const intro = element('p','So findest du im Faktencheck Klima & Energie Prüfungen, liest Quellen und kannst den Prüfstand einschätzen.');
     const content = element('div');
     wrap.append(title,intro,content);
     main.replaceChildren(wrap);
