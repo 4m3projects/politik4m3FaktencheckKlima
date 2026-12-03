@@ -494,6 +494,7 @@ document.addEventListener('click', e => {
   if (b) { setThumbChoice(b.dataset.thumbs); return; }
   if (e.target.closest('#thumb-setting')) setThumbChoice(youtubeToolsActive() ? 'nein' : 'ja');
 });
+updateThumbSetting();
 
 /* ---------- Vorschaubild unter Videolinks ---------- */
 /* Sind die YouTube-Vorschaubilder eingeschaltet, klappt beim Überfahren eines Links auf ein Video
