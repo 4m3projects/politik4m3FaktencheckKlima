@@ -388,6 +388,7 @@ async function pageVideoSync(id, opts = {}) {
   }
 
   function teardownPlayer() {
+    setYoutubeEmbedActive(false);
     playerAttempt = null; // Späte Rückrufe nach Fehler, Wiederholung oder Navigation ignorieren.
     clearPlayerReadyTimer();
     if (controller) { controller.destroy(); controller = null; }
@@ -397,6 +398,7 @@ async function pageVideoSync(id, opts = {}) {
   }
 
   async function startPlayer() {
+    setYoutubeEmbedActive(true);
     frame.innerHTML = '<div class="vc-loading" id="vc-yt" role="status">YouTube-Player wird geladen …</div>';
     timeEl.textContent = 'Player wird geladen …';
     let YT;

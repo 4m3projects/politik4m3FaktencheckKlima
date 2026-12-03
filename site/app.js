@@ -27,7 +27,7 @@ const STATUS = [
 ];
 const VKEY = Object.fromEntries(VERDICTS.map(v => [v.name, v.key]));
 
-const state = { index: null, pendingVideos: [], videos: new Map(), md: new Map(), tip: null, cleanup: null, relations: { relations: [] }, rel: null, claimBodies: new Map() };
+const state = { index: null, pendingVideos: [], youtubeEmbedActive: false, videos: new Map(), md: new Map(), tip: null, cleanup: null, relations: { relations: [] }, rel: null, claimBodies: new Map() };
 
 /* ---------- Hilfsfunktionen ---------- */
 
@@ -471,13 +471,20 @@ function thumbPrompt() {
     <div class="btn-row"><button type="button" class="btn" data-thumbs="ja">Vorschaubilder anzeigen</button><button type="button" class="btn ghost" data-thumbs="nein">Nein, danke</button></div>
   </div>`;
 }
+function youtubeToolsActive() {
+  return thumbChoice() === 'ja' || state.youtubeEmbedActive;
+}
+function setYoutubeEmbedActive(active) {
+  state.youtubeEmbedActive = active;
+  updateThumbSetting();
+}
 function updateThumbSetting() {
   const b = document.getElementById('thumb-setting');
   if (!b) return;
-  const on = thumbChoice() === 'ja';
+  const on = youtubeToolsActive();
   const label = b.querySelector('[data-thumb-label]');
   if (label) label.textContent = on ? 'YouTube an' : 'YouTube aus';
-  const accessible = on ? 'YouTube-Vorschaubilder an; ausschalten' : 'YouTube-Vorschaubilder aus; einschalten';
+  const accessible = on ? 'YouTube ausschalten: Vorschaubilder deaktivieren und Player schließen' : 'YouTube einschalten: Vorschaubilder anzeigen';
   b.title = accessible;
   b.setAttribute('aria-label', accessible);
   b.setAttribute('aria-pressed', on ? 'true' : 'false');
@@ -485,8 +492,9 @@ function updateThumbSetting() {
 document.addEventListener('click', e => {
   const b = e.target.closest('[data-thumbs]');
   if (b) { setThumbChoice(b.dataset.thumbs); return; }
-  if (e.target.closest('#thumb-setting')) setThumbChoice(thumbChoice() === 'ja' ? 'nein' : 'ja');
+  if (e.target.closest('#thumb-setting')) setThumbChoice(youtubeToolsActive() ? 'nein' : 'ja');
 });
+updateThumbSetting();
 
 /* ---------- Vorschaubild unter Videolinks ---------- */
 /* Sind die YouTube-Vorschaubilder eingeschaltet, klappt beim Überfahren eines Links auf ein Video

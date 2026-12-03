@@ -88,25 +88,25 @@
   <div class="wrap portal-tools-inner">
     <a class="portal-tool portal-overview" href="https://4m3projects.github.io/infos/projekte/faktenchecks/" aria-label="4M3: Übersicht der Faktencheck-Projekte" title="Zu den Faktencheck-Projekten von 4M3">4M3</a>
     <button class="portal-tool" id="portal-settings-open" type="button" aria-label="Einstellungen" title="Einstellungen" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3h4l.5 2.4 1.5.9 2.3-.8 2 3.5-1.8 1.6v1.8l1.8 1.6-2 3.5-2.3-.8-1.5.9-.5 2.4h-4l-.5-2.4-1.5-.9-2.3.8-2-3.5 1.8-1.6v-1.8L3.7 9l2-3.5 2.3.8 1.5-.9z"/><circle cx="12" cy="11.5" r="2.7"/></svg></button>
-    <button class="portal-tool" id="thumb-setting" type="button" aria-pressed="false" aria-label="YouTube-Vorschaubilder aus; einschalten" title="YouTube-Vorschaubilder aus; einschalten"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="m10 9 5 3-5 3z" fill="currentColor" stroke="none"/></svg><span data-thumb-label>YouTube aus</span></button>
+    <button class="portal-tool" id="thumb-setting" type="button" aria-pressed="false" aria-label="YouTube einschalten: Vorschaubilder anzeigen" title="YouTube einschalten: Vorschaubilder anzeigen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3"/><path d="m10 9 5 3-5 3z" fill="currentColor" stroke="none"/></svg><span data-thumb-label>YouTube aus</span></button>
     <button class="portal-tool" id="portal-fullscreen-toggle" type="button" aria-label="Vollbild einschalten" title="Vollbild einschalten" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></svg></button>
     <button class="portal-tool" id="portal-share-open" type="button" aria-label="Ansicht teilen" title="Ansicht teilen" aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.7 7.6-4.4m-7.6 7 7.6 4.4"/></svg></button>
   </div>
 </nav>
-<dialog class="portal-dialog" id="portal-settings" aria-labelledby="portal-settings-title">
-  <div class="portal-dialog-head"><h2 id="portal-settings-title">Einstellungen</h2><button class="portal-tool portal-dialog-close" type="button" aria-label="Schließen" title="Schließen" autofocus>×</button></div>
+<dialog class="portal-dialog" id="portal-settings-dialog" aria-labelledby="portal-settings-title">
+  <div class="portal-dialog-head"><h2 id="portal-settings-title">Einstellungen</h2><button class="portal-tool portal-dialog-close" type="button" data-portal-close aria-label="Schließen" title="Schließen" autofocus>×</button></div>
   <div class="portal-dialog-body"><fieldset class="portal-theme">
       <legend>Darstellung</legend>
       <label><input type="radio" name="portal-theme" value="system"> System</label>
       <label><input type="radio" name="portal-theme" value="light"> Hell</label>
       <label><input type="radio" name="portal-theme" value="dark"> Dunkel</label>
     </fieldset>
-    <p>Der YouTube-Schalter unten steuert nur Vorschaubilder. Der Player wird erst nach deinem Klick geladen.</p></div>
+    <p>YouTube an erlaubt Vorschaubilder, startet aber kein Video. YouTube aus schaltet die Bilder ab und beendet einen geöffneten oder gerade ladenden Player.</p></div>
 </dialog>
 <dialog class="portal-dialog" id="portal-share" aria-labelledby="portal-share-title">
-  <div class="portal-dialog-head"><h2 id="portal-share-title">Ansicht teilen</h2><button class="portal-tool portal-dialog-close" type="button" aria-label="Schließen" title="Schließen" autofocus>×</button></div>
-  <div class="portal-dialog-body"><label for="portal-share-url">Link zu dieser Ansicht</label>
-    <input id="portal-share-url" class="portal-share-url" type="url" readonly>
+  <div class="portal-dialog-head"><h2 id="portal-share-title">Ansicht teilen</h2><button class="portal-tool portal-dialog-close" type="button" data-portal-close aria-label="Schließen" title="Schließen" autofocus>×</button></div>
+  <div class="portal-dialog-body"><label for="portal-share-link">Link zu dieser Ansicht</label>
+    <input id="portal-share-link" class="portal-share-url" type="url" readonly>
     <div class="portal-share-actions">
       <button class="btn" type="button" id="portal-share-copy">Link kopieren</button>
       <button class="btn ghost" type="button" id="portal-share-native" hidden>Weitergeben …</button>
@@ -114,10 +114,11 @@
     <p id="portal-share-status" role="status"></p></div>
 </dialog>
 <dialog class="portal-dialog" id="portal-help" aria-labelledby="portal-help-title">
-  <div class="portal-dialog-head"><h2 id="portal-help-title">Hilfe</h2><button class="portal-tool portal-dialog-close" type="button" aria-label="Schließen" title="Schließen" autofocus>×</button></div>
+  <div class="portal-dialog-head"><h2 id="portal-help-title">Hilfe</h2><button class="portal-tool portal-dialog-close" type="button" data-portal-close aria-label="Schließen" title="Schließen" autofocus>×</button></div>
   <div class="portal-dialog-body"><p id="portal-help-status" role="status"></p>
+    <p><label for="portal-help-topic">Hilfethema: </label><select id="portal-help-topic" disabled></select></p>
     <div id="portal-help-content"></div>
-    <p><a id="portal-help-full" href="#/hilfe">Diese Hilfe als Seite öffnen</a></p></div>
+    <p><a id="portal-help-route" href="#/hilfe">Diese Hilfe als Seite öffnen</a></p></div>
 </dialog>
 </body>
 </html>
